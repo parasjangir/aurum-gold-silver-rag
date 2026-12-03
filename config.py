@@ -47,7 +47,7 @@ EMBEDDING_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 # function, so switching engines is a one-line change here.
 LLM_BACKEND = "groq"                    # "groq" | "claude" | "ollama"
 GROQ_MODEL = "llama-3.3-70b-versatile"  # reliable at reproducing exact price figures (8B garbled them)
-CLAUDE_MODEL = "claude-opus-4-8"        # used if you set LLM_BACKEND = "claude"
+CLAUDE_MODEL = "claude-opus-5"          # used if you set LLM_BACKEND = "claude"
 OLLAMA_MODEL = "llama3.2:3b"            # used if you set LLM_BACKEND = "ollama"
 
 MAX_ANSWER_TOKENS = 900
